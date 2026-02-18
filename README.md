@@ -1,0 +1,2 @@
+# AIDentify-Automated-Vehicle-Damage-Detection-Severity-Estimation
+Project uses deep learning to detect and localize vehicle damage from accident images. It identifies damaged parts, classifies damage types, and estimates severity. A multi-stage pipeline with segmentation models and post-processing improves accuracy, enabling faster, more consistent vehicle damage assessment for insurance and repair workflows.
